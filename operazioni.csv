@@ -4,3 +4,6 @@ data,coppia,azione,prezzo,motivo,valore_portafoglio
 2026-11-29 12:00,SOL-EUR,COMPRA,65.82,triangolo simmetrico,998.60
 2026-11-29 16:00,BTC-EUR,COMPRA,55227.25,triangolo discendente,998.60
 2026-11-30 00:00,ETH-EUR,COMPRA,1533.45,triangolo discendente,961.12
+2026-12-03 04:00,BTC-EUR,VENDI,51862.15,stop-loss,936.44
+2026-12-03 04:00,ETH-EUR,VENDI,1455.84,stop-loss,911.20
+2026-12-03 04:00,SOL-EUR,VENDI,61.94,stop-loss,938.33
