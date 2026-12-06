@@ -5,7 +5,7 @@
     "stop": 0.0,
     "obiettivo": 0.0,
     "prezzo_acquisto": 55227.25,
-    "ultima_candela": 1796486400
+    "ultima_candela": 1796500800
   },
   "ETH-EUR": {
     "euro": 911.1982879938761,
@@ -13,15 +13,15 @@
     "stop": 0.0,
     "obiettivo": 0.0,
     "prezzo_acquisto": 1533.45,
-    "ultima_candela": 1796486400
+    "ultima_candela": 1796500800
   },
   "SOL-EUR": {
-    "euro": 938.3300335220213,
-    "crypto": 0.0,
-    "stop": 0.0,
-    "obiettivo": 0.0,
-    "prezzo_acquisto": 65.823,
-    "ultima_candela": 1796486400
+    "euro": 0.0,
+    "crypto": 17.98219796336629,
+    "stop": 49.069,
+    "obiettivo": 67.75266666666667,
+    "prezzo_acquisto": 52.108,
+    "ultima_candela": 1796500800
   },
   "_ultimo_riepilogo": "2026-49"
 }
