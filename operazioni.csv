@@ -8,3 +8,4 @@ data,coppia,azione,prezzo,motivo,valore_portafoglio
 2026-12-03 04:00,ETH-EUR,VENDI,1455.84,stop-loss,911.20
 2026-12-03 04:00,SOL-EUR,VENDI,61.94,stop-loss,938.33
 2026-12-05 20:00,SOL-EUR,COMPRA,52.11,triangolo discendente,937.02
+2026-12-06 00:00,ETH-EUR,COMPRA,1282.52,testa e spalle inverso,909.92
