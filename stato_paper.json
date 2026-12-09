@@ -1,11 +1,11 @@
 {
   "BTC-EUR": {
-    "euro": 984.8212287680263,
-    "crypto": 0.0,
-    "stop": 0.0,
-    "obiettivo": 0.0,
-    "prezzo_acquisto": 41573.17,
-    "ultima_candela": 1796774400
+    "euro": 0.0,
+    "crypto": 0.022142114965787503,
+    "stop": 42493.35,
+    "obiettivo": 46573.07285714286,
+    "prezzo_acquisto": 44415.02,
+    "ultima_candela": 1796788800
   },
   "ETH-EUR": {
     "euro": 919.630266891652,
@@ -13,7 +13,7 @@
     "stop": 0.0,
     "obiettivo": 0.0,
     "prezzo_acquisto": 1282.52,
-    "ultima_candela": 1796774400
+    "ultima_candela": 1796788800
   },
   "SOL-EUR": {
     "euro": 1014.2485666593412,
@@ -21,7 +21,7 @@
     "stop": 0.0,
     "obiettivo": 0.0,
     "prezzo_acquisto": 52.108,
-    "ultima_candela": 1796774400
+    "ultima_candela": 1796788800
   },
   "_ultimo_riepilogo": "2026-50"
 }
