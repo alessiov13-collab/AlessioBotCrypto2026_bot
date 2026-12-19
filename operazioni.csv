@@ -15,3 +15,5 @@ data,coppia,azione,prezzo,motivo,valore_portafoglio
 2026-12-07 12:00,SOL-EUR,VENDI,56.48,triangolo ascendente,1014.25
 2026-12-09 04:00,BTC-EUR,COMPRA,44415.02,testa e spalle inverso,983.44
 2026-12-15 00:00,BTC-EUR,VENDI,42059.41,stop-loss,929.98
+2026-12-19 00:00,BTC-EUR,COMPRA,43990.89,testa e spalle inverso,928.68
+2026-12-19 00:00,SOL-EUR,COMPRA,56.15,testa e spalle inverso,1012.83
